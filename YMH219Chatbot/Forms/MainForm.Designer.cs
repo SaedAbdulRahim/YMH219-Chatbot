@@ -196,25 +196,25 @@ partial class MainForm
         pnlHataSerit.Name = "pnlHataSerit";
         pnlHataSerit.Size = new Size(5, 40);
 
-        btnHataKapat.Anchor = AnchorStyles.Top | AnchorStyles.Right;
         btnHataKapat.BackColor = Color.Transparent;
         btnHataKapat.Cursor = Cursors.Hand;
+        btnHataKapat.Dock = DockStyle.Right;
         btnHataKapat.FlatAppearance.BorderSize = 0;
         btnHataKapat.FlatStyle = FlatStyle.Flat;
-        btnHataKapat.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+        btnHataKapat.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
         btnHataKapat.ForeColor = Color.FromArgb(153, 27, 27);
-        btnHataKapat.Location = new Point(986, 6);
         btnHataKapat.Name = "btnHataKapat";
-        btnHataKapat.Size = new Size(28, 28);
+        btnHataKapat.Width = 34;
         btnHataKapat.Text = "✕";
         btnHataKapat.Click += BtnHataKapat_Click;
 
         lblHataMesaji.AutoSize = true;
+        lblHataMesaji.Dock = DockStyle.Fill;
         lblHataMesaji.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
         lblHataMesaji.ForeColor = Color.FromArgb(153, 27, 27);
-        lblHataMesaji.Location = new Point(14, 10);
-        lblHataMesaji.MaximumSize = new Size(940, 0);
+        lblHataMesaji.MaximumSize = new Size(920, 0);
         lblHataMesaji.Name = "lblHataMesaji";
+        lblHataMesaji.Padding = new Padding(10, 4, 8, 4);
         lblHataMesaji.Text = string.Empty;
 
         pnlHata.Controls.Add(lblHataMesaji);
